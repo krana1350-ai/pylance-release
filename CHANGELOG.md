@@ -1,5 +1,1065 @@
 # Changelog
 
+## 2026.2.108 (8 July 2026) PreRelease
+
+Notable changes:
+
+-   Bug fix: No error squiggle under "str" [pylance-release#8104](https://github.com/microsoft/pylance-release/issues/8104)
+-   Bug fix: [TSP] Pyrefly: completions on an Enum class omit the declared members and Enum API (click ParameterSource) [pylance-release#8100](https://github.com/microsoft/pylance-release/issues/8100)
+-   Bug fix: [TSP] Pyrefly: hover on annotated @property drops Optional (| None) from the return type (flask Request) [pylance-release#8097](https://github.com/microsoft/pylance-release/issues/8097)
+-   Bug fix: [TSP] Pyrefly: hover on url_for shows wrong parameter types (bool for str, \*\*kwargs as Module("typing")) (flask) [pylance-release#8094](https://github.com/microsoft/pylance-release/issues/8094)
+-   Bug fix: [TSP] Pyrefly: member completions on self omit 84 inherited members (flask Flask) [pylance-release#8093](https://github.com/microsoft/pylance-release/issues/8093)
+-   Bug fix: `python.analysis.addFoldersForPythonProjects` should be renamed to instead reflect the intent of the customer [pylance-release#8085](https://github.com/microsoft/pylance-release/issues/8085)
+-   Bug fix: Suggestions no longer support creating a docstring [pylance-release#8072](https://github.com/microsoft/pylance-release/issues/8072)
+-   Bug fix: Provide type information for values for a TypedDict in autocomplete [pylance-release#7901](https://github.com/microsoft/pylance-release/issues/7901)
+-   Bug fix: Triple quotes not getting auto closed for format strings [pylance-release#7897](https://github.com/microsoft/pylance-release/issues/7897)
+-   Bug fix: How best to handle class hierarchies [pylance-release#7303](https://github.com/microsoft/pylance-release/issues/7303)
+-   Enhancement: Renaming function/class parameters should recognize calls done through functools partial [pylance-release#7149](https://github.com/microsoft/pylance-release/issues/7149)
+-   Enhancement: [feature request] Add Quick-Fix for misspelled APIs, e.g., `Module 're' has no 'findAll' member; maybe 'findall'? Pylint E1101:no-member` [pylance-release#6960](https://github.com/microsoft/pylance-release/issues/6960)
+-   Enhancement: Show message box to configure exclude [pylance-release#6739](https://github.com/microsoft/pylance-release/issues/6739)
+-   Bug fix: Renaming class property doesn't update structural pattern matching uses of the renamed property [pylance-release#6731](https://github.com/microsoft/pylance-release/issues/6731)
+-   Bug fix: Inherit docstring from super class when missing in subclass [pylance-release#6287](https://github.com/microsoft/pylance-release/issues/6287)
+-   Bug fix: Wrong argument provided during auto completion if inside a collection [pylance-release#6066](https://github.com/microsoft/pylance-release/issues/6066)
+-   Bug fix: a subclass member variable is not recognized as the same variable in superclass unless it has an explicit type hint [pylance-release#5890](https://github.com/microsoft/pylance-release/issues/5890)
+-   Bug fix: parse error on magic statement on ipython mode. [pylance-release#5808](https://github.com/microsoft/pylance-release/issues/5808)
+-   Bug fix: No type or autocomplete present in test function despite pytest fixture having type hint on mouseover [pylance-release#5702](https://github.com/microsoft/pylance-release/issues/5702)
+-   Bug fix: "Extract method" refactor produces incorrect code [pylance-release#5561](https://github.com/microsoft/pylance-release/issues/5561)
+-   Bug fix: "Add import" code action can add import after imported symbol usage [pylance-release#5425](https://github.com/microsoft/pylance-release/issues/5425)
+-   Enhancement: Indentation format is enforcing auto pep 8 even when the previous line is at a different indent [pylance-release#5415](https://github.com/microsoft/pylance-release/issues/5415)
+-   Enhancement: Autocomplete for Literal with formatted string type hint [pylance-release#5333](https://github.com/microsoft/pylance-release/issues/5333)
+-   Enhancement: allow inserting inlay hints with Any inside a callable [pylance-release#5253](https://github.com/microsoft/pylance-release/issues/5253)
+-   Enhancement: Edge case in `Auto Format Strings` setting feature [pylance-release#5185](https://github.com/microsoft/pylance-release/issues/5185)
+-   Bug fix: block comments not adapt with python. [pylance-release#5091](https://github.com/microsoft/pylance-release/issues/5091)
+-   Bug fix: Installed stubs don't take precedence over bundled stubs [pylance-release#5031](https://github.com/microsoft/pylance-release/issues/5031)
+-   Enhancement: Add Semantic modifiers for keyword arguments in function or class call. [pylance-release#4944](https://github.com/microsoft/pylance-release/issues/4944)
+-   Bug fix: Code folding on `with` blocks breaks on multi-line `with` statement. [pylance-release#4036](https://github.com/microsoft/pylance-release/issues/4036)
+-   Bug fix: Routes for flask functions are marked as unaccessed [pylance-release#3970](https://github.com/microsoft/pylance-release/issues/3970)
+-   Enhancement: Functions in os module only show type stubs information (both on hover and when doing "go to definition") [pylance-release#2486](https://github.com/microsoft/pylance-release/issues/2486)
+
+## 2026.2.107 (1 July 2026) PreRelease
+
+Notable changes:
+
+-   Enhancement: Prioritize completions for class types from union types in `match`/`case` [pylance-release#5141](https://github.com/microsoft/pylance-release/issues/5141)
+-   Bug fix: Refactoring is not possible if marked block starts with a comment [pylance-release#5125](https://github.com/microsoft/pylance-release/issues/5125)
+-   Bug fix: "Extract method" produces syntax error with multiline except clause [pylance-release#2146](https://github.com/microsoft/pylance-release/issues/2146)
+
+## 2026.2.106 (25 June 2026) PreRelease
+
+Notable changes:
+
+-   Bug fix: [TSP] Pyrefly is being spammed in pytorch [pylance-release#8078](https://github.com/microsoft/pylance-release/issues/8078)
+-   Bug fix: Pylance using the wrong interpreter [pylance-release#7443](https://github.com/microsoft/pylance-release/issues/7443)
+-   Bug fix: Have an option to show all the properties of a object first rather defaulting to alphebetical order. [pylance-release#7376](https://github.com/microsoft/pylance-release/issues/7376)
+-   Bug fix: Inserting inlay return types resolves type aliases [pylance-release#7164](https://github.com/microsoft/pylance-release/issues/7164)
+-   Bug fix: Keys in inline typed dictionaries are shown as variables [pylance-release#7145](https://github.com/microsoft/pylance-release/issues/7145)
+-   Bug fix: Pylance does not set current working directory to workspace root when discovering sys.path [pylance-release#7109](https://github.com/microsoft/pylance-release/issues/7109)
+-   Enhancement: Wrong signature hint with unpacked parameterized typed dict as variadic keyword parameter [pylance-release#7047](https://github.com/microsoft/pylance-release/issues/7047)
+-   Bug fix: Feature Requests: Support for cross-reference syntax in `mkdocstring` [pylance-release#6611](https://github.com/microsoft/pylance-release/issues/6611)
+-   Bug fix: typing mode status bar item doesn't get updated as `pyrightconfig/pyproject` file get updated. [pylance-release#6500](https://github.com/microsoft/pylance-release/issues/6500)
+-   Bug fix: Code prompt docstring displays incorrectly [pylance-release#6419](https://github.com/microsoft/pylance-release/issues/6419)
+-   Bug fix: Missing docstring for descriptor alias [pylance-release#6392](https://github.com/microsoft/pylance-release/issues/6392)
+-   Bug fix: Python version from pyrightconfig.json is not shown to the user [pylance-release#6345](https://github.com/microsoft/pylance-release/issues/6345)
+-   Enhancement: Pyc files should make the reportMissingModuleSource error not show up [pylance-release#6226](https://github.com/microsoft/pylance-release/issues/6226)
+-   Bug fix: Pylance + VS Code - Inline Quick Suggestions swapping with each keypress [pylance-release#6203](https://github.com/microsoft/pylance-release/issues/6203)
+-   Bug fix: Go to def doesnt go to user-defined class [pylance-release#6086](https://github.com/microsoft/pylance-release/issues/6086)
+-   Bug fix: `reportShadowedImports` doesn't report diagnostics for files that are overriding a `stdlib` module [pylance-release#5979](https://github.com/microsoft/pylance-release/issues/5979)
+-   Bug fix: "Add...to extraPaths" doesn't work in multiroot workspace [pylance-release#5946](https://github.com/microsoft/pylance-release/issues/5946)
+-   Enhancement: Surface reportAttributeAccessIssue even when type checking mode set to off [pylance-release#5758](https://github.com/microsoft/pylance-release/issues/5758)
+-   Bug fix: Code action named "Extract method" even when not in a class context [pylance-release#5662](https://github.com/microsoft/pylance-release/issues/5662)
+-   Enhancement: Semantic Highlighting for Constants [pylance-release#5611](https://github.com/microsoft/pylance-release/issues/5611)
+-   Enhancement: `python.analysis.inlayHints.callArgumentNames`: Option to exclude argument names when the variable name matches [pylance-release#5392](https://github.com/microsoft/pylance-release/issues/5392)
+-   Enhancement: Rename key in TypedDict using "rename symbol" refactor should update all instances of that TypedDict [pylance-release#5386](https://github.com/microsoft/pylance-release/issues/5386)
+-   Bug fix: When renaming var in parens, rename prompt shows `(var_name)` instead of `var_name` [pylance-release#5372](https://github.com/microsoft/pylance-release/issues/5372)
+-   Bug fix: Providing **builtins**.pyi causes lots of "Could not resolve source for '**builtins**'" trace log output [pylance-release#5365](https://github.com/microsoft/pylance-release/issues/5365)
+-   Enhancement: Show function return value documentation on hover over the `->` annotation [pylance-release#5312](https://github.com/microsoft/pylance-release/issues/5312)
+-   Bug fix: Pylance inlay hints do not honor python version [pylance-release#5255](https://github.com/microsoft/pylance-release/issues/5255)
+
+## 2026.2.105 (17 June 2026) PreRelease
+
+Notable changes:
+
+-   Bug fix: [TSP] Hovering over submodules doesn't seem to work. [pylance-release#8076](https://github.com/microsoft/pylance-release/issues/8076)
+-   Bug fix: [TSP] Go to type definition doesn't work [pylance-release#8075](https://github.com/microsoft/pylance-release/issues/8075)
+-   Bug fix: [TSP] Pandas imports don't work [pylance-release#8074](https://github.com/microsoft/pylance-release/issues/8074)
+-   Bug fix: [TSP] Completions don't work for dynamic typed dicts [pylance-release#8073](https://github.com/microsoft/pylance-release/issues/8073)
+-   Bug fix: Parameter highlight is offset for python methods defined as `def method(self, /, ...)` [pylance-release#8069](https://github.com/microsoft/pylance-release/issues/8069)
+-   Bug fix: [TSP] Types and functions imported from other modules show up as unknown when using Pyrefly [pylance-release#8062](https://github.com/microsoft/pylance-release/issues/8062)
+-   Bug fix: 'Go to Definition' should be special-cased for `typing` aliases for `collections.abc` ABCs [pylance-release#8035](https://github.com/microsoft/pylance-release/issues/8035)
+-   Bug fix: [TSP] interactive window support [pylance-release#8027](https://github.com/microsoft/pylance-release/issues/8027)
+-   Bug fix: [TSP] symlinked definitions across multiple files [pylance-release#8026](https://github.com/microsoft/pylance-release/issues/8026)
+-   Bug fix: [TSP] Goto def doesn't work on special methods [pylance-release#8016](https://github.com/microsoft/pylance-release/issues/8016)
+-   Bug fix: [TSP] Version incompatibilities causes Pylance to not run [pylance-release#8014](https://github.com/microsoft/pylance-release/issues/8014)
+-   Bug fix: [TSP] Switch to Pyrefly dialog should provide "Learn more" button (and maybe open Settings dialog instead of making the change directly) [pylance-release#8012](https://github.com/microsoft/pylance-release/issues/8012)
+-   Bug fix: variable type inlay hints seem to be truncated to 32 characters, regardless of the editor inline hint length setting [pylance-release#7972](https://github.com/microsoft/pylance-release/issues/7972)
+-   Bug fix: File watching is acting weird in dev container [pylance-release#7635](https://github.com/microsoft/pylance-release/issues/7635)
+-   Bug fix: Is decorator Syntax highlighting meant to be applied inconsistently depending on variable type? [pylance-release#7502](https://github.com/microsoft/pylance-release/issues/7502)
+-   Bug fix: Errors for standard library and external package files persist after the files are closed [pylance-release#7440](https://github.com/microsoft/pylance-release/issues/7440)
+-   Enhancement: Type hints of member variables of a class which explicitly implements protocols [pylance-release#7390](https://github.com/microsoft/pylance-release/issues/7390)
+-   Bug fix: Semantic highlighting doesn't refresh when impacted by edit performed outside VS Code [pylance-release#7295](https://github.com/microsoft/pylance-release/issues/7295)
+-   Bug fix: Changing kernel in a notebook doesn't refresh semantic tokens [pylance-release#7184](https://github.com/microsoft/pylance-release/issues/7184)
+-   Enhancement: Move symbol to doesn't work if the sub directory has a hyphen in it. [pylance-release#7042](https://github.com/microsoft/pylance-release/issues/7042)
+-   Bug fix: Jupyter Notebook syntax highlighting breaks for multiroot workspace when root is added [pylance-release#6755](https://github.com/microsoft/pylance-release/issues/6755)
+-   Bug fix: IntelliSense not working for documents with custom URI schemes [pylance-release#6612](https://github.com/microsoft/pylance-release/issues/6612)
+-   Bug fix: Quick fix "Add import" not working when file or path (directory) is excluded in pyrightconfig.json [pylance-release#6535](https://github.com/microsoft/pylance-release/issues/6535)
+-   Bug fix: Support inlay hint navigation on parameter [pylance-release#6501](https://github.com/microsoft/pylance-release/issues/6501)
+-   Bug fix: Pylance inheritance and hints [pylance-release#6464](https://github.com/microsoft/pylance-release/issues/6464)
+-   Bug fix: pytest fixtures dimmed as unused import despite being used [pylance-release#6458](https://github.com/microsoft/pylance-release/issues/6458)
+-   Bug fix: detected unhandled Python exception in '...extensions/ms-python.vscode-pylance-2024.3.2/dist/bundled/files/get_pytest_options.py' [pylance-release#6295](https://github.com/microsoft/pylance-release/issues/6295)
+-   Bug fix: Pyright emits meaningless `reportMissingModuleSource` warnings for submodules of native extension [pylance-release#6269](https://github.com/microsoft/pylance-release/issues/6269)
+-   Bug fix: Move to symbol fails to move import reference if there's a "from foo import bar" in the destination file [pylance-release#5973](https://github.com/microsoft/pylance-release/issues/5973)
+-   Bug fix: pylance loses link to a object if it was returned by fixture [pylance-release#5718](https://github.com/microsoft/pylance-release/issues/5718)
+-   Bug fix: Moving a .pyi file shoudn't move it's .py twin when under the typings folder [pylance-release#5562](https://github.com/microsoft/pylance-release/issues/5562)
+-   Bug fix: Generated relative local imports are mixed with absolute local imports [pylance-release#5550](https://github.com/microsoft/pylance-release/issues/5550)
+-   Bug fix: Support `missing module import` diagnostic in `change spelling` [pylance-release#5530](https://github.com/microsoft/pylance-release/issues/5530)
+-   Bug fix: Can't go to definition on `shutil.rmtree` [pylance-release#5472](https://github.com/microsoft/pylance-release/issues/5472)
+-   Enhancement: Completion items are sent back with a lot of duplicates [pylance-release#4919](https://github.com/microsoft/pylance-release/issues/4919)
+
+## 2026.2.104 (2 June 2026) PreRelease
+
+Notable changes:
+
+-   Bug fix: Support Sphinx target resolution in ReST cross-references [pylance-release#8054](https://github.com/microsoft/pylance-release/issues/8054)
+-   Bug fix: Incorrect preview of imported constant values [pylance-release#8036](https://github.com/microsoft/pylance-release/issues/8036)
+-   Bug fix: [TSP] typeHierarchy support [pylance-release#8028](https://github.com/microsoft/pylance-release/issues/8028)
+-   Bug fix: [TSP] Type server hangs, resulting in frozen hover/go to def/... [pylance-release#8021](https://github.com/microsoft/pylance-release/issues/8021)
+-   Bug fix: [TSP] Parameter hints don't work with TSP [pylance-release#8020](https://github.com/microsoft/pylance-release/issues/8020)
+-   Bug fix: [TSP] Opening an interactive window hangs Pyrefly/TSP integration [pylance-release#8018](https://github.com/microsoft/pylance-release/issues/8018)
+-   Bug fix: [TSP] Using pyrefly as a diagnostics source hangs [pylance-release#8011](https://github.com/microsoft/pylance-release/issues/8011)
+-   Bug fix: Erroneous tooltip hyperlinking behaviour for restructured text when using py:meth directive to reference dunder in same class [pylance-release#8005](https://github.com/microsoft/pylance-release/issues/8005)
+-   Bug fix: Incorrect Text for Pylance MCP Tools Descriptor [pylance-release#7988](https://github.com/microsoft/pylance-release/issues/7988)
+-   Bug fix: No supported option to completely disable current and future 'python.analysis.aiCodeActions' settings [pylance-release#7963](https://github.com/microsoft/pylance-release/issues/7963)
+-   Bug fix: Pylance don't autoupdate its settings on `pyproject.toml` settings update [pylance-release#7928](https://github.com/microsoft/pylance-release/issues/7928)
+-   Bug fix: Support lazy imports [pylance-release#7891](https://github.com/microsoft/pylance-release/issues/7891)
+-   Bug fix: LSP autocomplete inside of match arms gives invalid values. [pylance-release#7237](https://github.com/microsoft/pylance-release/issues/7237)
+-   Bug fix: Enable supportRestructuredText leads to visible non-breaking space in docstrings [pylance-release#7084](https://github.com/microsoft/pylance-release/issues/7084)
+-   Bug fix: Add Go to definition for operators and **call** calls [pylance-release#7081](https://github.com/microsoft/pylance-release/issues/7081)
+-   Enhancement: Hover oddities [pylance-release#7061](https://github.com/microsoft/pylance-release/issues/7061)
+-   Bug fix: Type hierarchy only finds direct subtypes when methods have `@override` decorator [pylance-release#6885](https://github.com/microsoft/pylance-release/issues/6885)
+-   Bug fix: Inlay hints show ParamSpec as Callable [pylance-release#6748](https://github.com/microsoft/pylance-release/issues/6748)
+-   Bug fix: TypedDict PEP-584 update operator has no auto-completion [pylance-release#6625](https://github.com/microsoft/pylance-release/issues/6625)
+-   Enhancement: Duplicate common keys are shown when using union of `TypedDict` [pylance-release#6020](https://github.com/microsoft/pylance-release/issues/6020)
+-   Bug fix: Intellisense is popping up parameters when it is definitely NOT needed [pylance-release#5965](https://github.com/microsoft/pylance-release/issues/5965)
+-   Enhancement: Default package index depth for django should be higher [pylance-release#5953](https://github.com/microsoft/pylance-release/issues/5953)
+-   Bug fix: Copying and pasting code from function body messes up with indentation [pylance-release#5885](https://github.com/microsoft/pylance-release/issues/5885)
+-   Enhancement: Code action to insert assert to narrow type [pylance-release#5624](https://github.com/microsoft/pylance-release/issues/5624)
+-   Bug fix: Documentation on dataclass constructor argument typed as optional with default value does not show the full type [pylance-release#5607](https://github.com/microsoft/pylance-release/issues/5607)
+-   Enhancement: Parentheses and the atom they contain are both colored [pylance-release#5584](https://github.com/microsoft/pylance-release/issues/5584)
+-   Bug fix: Derived method completions use incorrect return type annotations when differing by `async` modifier. [pylance-release#5542](https://github.com/microsoft/pylance-release/issues/5542)
+-   Bug fix: Unimported pytest fixtures are recognized by hover [pylance-release#4900](https://github.com/microsoft/pylance-release/issues/4900)
+-   Bug fix: Pressing tab to autocomplete a named kwarg results in two `==` if replacing existing kwarg [pylance-release#4808](https://github.com/microsoft/pylance-release/issues/4808)
+-   Bug fix: Refactoring detection is sensitive to comments [pylance-release#4586](https://github.com/microsoft/pylance-release/issues/4586)
+-   Bug fix: Correct type hints for meta-function that takes a function as an argument (ParamSpec) [pylance-release#4391](https://github.com/microsoft/pylance-release/issues/4391)
+-   Bug fix: New line leaves a trailing whitespace [pylance-release#4354](https://github.com/microsoft/pylance-release/issues/4354)
+-   Bug fix: The autocomplete popup should not appear on typing a left square bracket if no specific suggestions are available [pylance-release#3573](https://github.com/microsoft/pylance-release/issues/3573)
+-   Bug fix: Dedent nested `else` blocks correctly [pylance-release#4820](https://github.com/microsoft/pylance-release/issues/4820)
+
+## 2026.2.103 (13 May 2026) PreRelease
+
+Notable changes:
+
+-   Enhancement: minor refactor
+
+## 2026.2.102 (11 May 2026) PreRelease
+
+Notable changes:
+
+-   Bug fix: `python.analysis.pyrightVersion` does not resolve `${workspaceFolder}` or relative paths [pylance-release#7996](https://github.com/microsoft/pylance-release/issues/7996)
+-   Bug fix: "python.analysis.typeEvaluation.disableBytesTypePromotions" shows the wrong default value in the UI [pylance-release#7994](https://github.com/microsoft/pylance-release/issues/7994)
+-   Bug fix: self. completions (from #5773) should not override local parameter completions / add setting to disable [pylance-release#7895](https://github.com/microsoft/pylance-release/issues/7895)
+-   Bug fix: Docstrings of overloaded functions are not preserved in the hover provider through a decorator function in some cases [pylance-release#7600](https://github.com/microsoft/pylance-release/issues/7600)
+-   Bug fix: Inlay hints for functions that return `itemgetter` and `attrgetter` objects are invalid [pylance-release#7249](https://github.com/microsoft/pylance-release/issues/7249)
+-   Bug fix: No docstring shown for `dict.update` [pylance-release#5831](https://github.com/microsoft/pylance-release/issues/5831)
+
+## 2026.2.101 (24 April 2026) PreRelease
+
+Notable changes:
+
+-   Bug fix: [TSP][Pyrefly] Hover errors out [pylance-release#7965](https://github.com/microsoft/pylance-release/issues/7965)
+-   Bug fix: Incorrect hints for for cycles [pylance-release#7953](https://github.com/microsoft/pylance-release/issues/7953)
+-   Bug fix: [TSP] Double errors with pyrefly [pylance-release#7950](https://github.com/microsoft/pylance-release/issues/7950)
+-   Bug fix: Spurious unresolved imports in dependencies (not user code) in multi-root workspace [pylance-release#7497](https://github.com/microsoft/pylance-release/issues/7497)
+-   Bug fix: Pylance using the wrong interpreter in parallel folders of a multi-root workspace when in LIGHT mode [pylance-release#7495](https://github.com/microsoft/pylance-release/issues/7495)
+-   Enhancement: Add more logging and telemetry to find out why pylance crashed [pylance-release#6613](https://github.com/microsoft/pylance-release/issues/6613)
+-   Enhancement: Don't show errors in stdlib files [pylance-release#6453](https://github.com/microsoft/pylance-release/issues/6453)
+-   Enhancement: There are still some deficiencies in automatic completion [pylance-release#6036](https://github.com/microsoft/pylance-release/issues/6036)
+-   Bug fix: Explore Python IntelliSense in Copilot chat code blocks [pylance-release#6008](https://github.com/microsoft/pylance-release/issues/6008)
+
+## 2026.2.100 (3 April 2026) PreRelease
+
+Notable changes:
+
+-   Bug fix: Pylance crashes when VSCode Python REPL is opened with a `uv tool` installed Ipython3 [pylance-release#7947](https://github.com/microsoft/pylance-release/issues/7947)
+-   Bug fix: Intermittent incorrect autofill of type annotation [pylance-release#7934](https://github.com/microsoft/pylance-release/issues/7934)
+-   Bug fix: No auto import completions for the `rich` library [pylance-release#7925](https://github.com/microsoft/pylance-release/issues/7925)
+-   Bug fix: Pylance crashes with EISDIR when workspace contains a .env directory instead of a .env file [pylance-release#7915](https://github.com/microsoft/pylance-release/issues/7915)
+-   Enhancement: Syntax highlighting doesn't work with escape characters [pylance-release#7863](https://github.com/microsoft/pylance-release/issues/7863)
+-   Bug fix: Signature help doesn't work with @wrap [pylance-release#7848](https://github.com/microsoft/pylance-release/issues/7848)
+-   Bug fix: Restructured text for empty references is removing `_` on the end or front of the reference text [pylance-release#7829](https://github.com/microsoft/pylance-release/issues/7829)
+-   Enhancement: Feature Request - live output for `pylanceRunCodeSnippet` [pylance-release#7595](https://github.com/microsoft/pylance-release/issues/7595)
+-   Bug fix: Pytest fixture completions don't work in test class functions [pylance-release#7351](https://github.com/microsoft/pylance-release/issues/7351)
+-   Bug fix: Dismiss certain notifications. [pylance-release#7343](https://github.com/microsoft/pylance-release/issues/7343)
+-   Bug fix: Inserting inlay return types is missing originating module for generic types [pylance-release#7165](https://github.com/microsoft/pylance-release/issues/7165)
+-   Bug fix: Suppress diagnostic for terminal scheme [pylance-release#7148](https://github.com/microsoft/pylance-release/issues/7148)
+-   Bug fix: Deleting a cell/scrolling causes error in language server (pylance) [pylance-release#7110](https://github.com/microsoft/pylance-release/issues/7110)
+-   Bug fix: String literal type for variable causes incorrect hints for TypedDict keys [pylance-release#6801](https://github.com/microsoft/pylance-release/issues/6801)
+-   Bug fix: Method docs line break render incorrect [pylance-release#6605](https://github.com/microsoft/pylance-release/issues/6605)
+-   Enhancement: add `LanguageServerMode` in status bar item [pylance-release#6503](https://github.com/microsoft/pylance-release/issues/6503)
+-   Bug fix: Wildcard imports trip up module discovery? `not a known attribute of module` [pylance-release#6398](https://github.com/microsoft/pylance-release/issues/6398)
+-   Bug fix: No suggestion for container of `Literal` with fallback [pylance-release#6123](https://github.com/microsoft/pylance-release/issues/6123)
+-   Bug fix: `Files to analyze` count doesn't stack in multi-workspace scenarios [pylance-release#5884](https://github.com/microsoft/pylance-release/issues/5884)
+-   Enhancement: Offer jedi users to switch to pylance (if they have pylance installed) [pylance-release#5770](https://github.com/microsoft/pylance-release/issues/5770)
+-   Enhancement: Provide command to generate partial stubs in typings folder [pylance-release#5526](https://github.com/microsoft/pylance-release/issues/5526)
+-   Enhancement: Add a feature to disable following symlinks when indexing repository [pylance-release#5158](https://github.com/microsoft/pylance-release/issues/5158)
+-   Bug fix: [Bug] F2 Renames Shadowed Variables Globally [pylance-release#4914](https://github.com/microsoft/pylance-release/issues/4914)
+-   Enhancement: Django. support django orm autocompletion [pylance-release#3704](https://github.com/microsoft/pylance-release/issues/3704)
+
+## 2026.2.1 (30 March 2026) Release
+
+Notable changes:
+
+-   Release version that includes changes through the [2026.1.102](https://github.com/microsoft/pylance-release/blob/main/CHANGELOG.md#20261102-12-march-2026-prerelease) prerelease build.
+
+## 2026.1.102 (12 March 2026) PreRelease
+
+Notable changes:
+
+-   Bug fix: Pylance is crashing every ~10 minutes - handleover error [pylance-release#7866](https://github.com/microsoft/pylance-release/issues/7866)
+-   Bug fix: .bashrc env vars for Python are ignored after latest release [pylance-release#7904](https://github.com/microsoft/pylance-release/issues/7904)
+-   Enhancement: [macOS] False "Match statements require Python 3.10 or newer" [pylance-release#7884](https://github.com/microsoft/pylance-release/issues/7884)
+
+## 2026.1.101 (5 March 2026) PreRelease
+
+Notable changes:
+
+-   Enhancement: How to search python function definitions across all installed packages [pylance-release#7903](https://github.com/microsoft/pylance-release/issues/7903)
+-   Bug fix: reportCallIssue : False error message: No overloads for "sorted" match the provided arguments [pylance-release#7878](https://github.com/microsoft/pylance-release/issues/7878)
+-   Bug fix: Moving Folders And Multiple Files - Python Imports Not Refactoring [pylance-release#7051](https://github.com/microsoft/pylance-release/issues/7051)
+-   Bug fix: Pytest fixtures and tests do not have autocompletion for types [pylance-release#5203](https://github.com/microsoft/pylance-release/issues/5203)
+
+## 2026.1.100 (26 February 2026) PreRelease
+
+Notable changes:
+
+-   Bug fix: Semantic token types of TypeAlias of Union, Callable, Literal, ParamSpec, TypeVar, Never, and Any are variable when it should be class [pylance-release#7908](https://github.com/microsoft/pylance-release/issues/7908)
+-   Bug fix: Autocompletion tooltip shows wrong value for underscored floats [pylance-release#7906](https://github.com/microsoft/pylance-release/issues/7906)
+-   Bug fix: Pylance does not link to classes in param type, only shows formatted text [pylance-release#7902](https://github.com/microsoft/pylance-release/issues/7902)
+-   Bug fix: Ignoring notebook errors is hard to figure out what to do [pylance-release#7899](https://github.com/microsoft/pylance-release/issues/7899)
+-   Bug fix: "Expand selection" can't select string without quotes in multiword f/r/b-strings [pylance-release#7896](https://github.com/microsoft/pylance-release/issues/7896)
+-   Enhancement: MCP server: consider using OS ephemeral ports to avoid collisions with dev servers [pylance-release#7886](https://github.com/microsoft/pylance-release/issues/7886)
+-   Bug fix: MCP `pylanceRunCodeSnippet` timeout units are undocumented (milliseconds); `timeout=0` causes immediate cancellation [pylance-release#7869](https://github.com/microsoft/pylance-release/issues/7869)
+-   Bug fix: inherit all decorators when override a member. [pylance-release#7840](https://github.com/microsoft/pylance-release/issues/7840)
+-   Bug fix: inlay hints for return type changes on mouse hover [pylance-release#7620](https://github.com/microsoft/pylance-release/issues/7620)
+-   Bug fix: Possible error in rendering google-style docstring with nested list in argument description [pylance-release#7568](https://github.com/microsoft/pylance-release/issues/7568)
+-   Bug fix: Insertion of `Callable` doesn't import symbol though symbol is missing [pylance-release#7296](https://github.com/microsoft/pylance-release/issues/7296)
+-   Bug fix: Suffix role markers in reStructuredText docstrings [pylance-release#7015](https://github.com/microsoft/pylance-release/issues/7015)
+-   Enhancement: Show Preview of Constant Values on Hover [pylance-release#6870](https://github.com/microsoft/pylance-release/issues/6870)
+-   Bug fix: Incorrect Rendering of the Return Section of Google Style Docstrings with Type Annotations Inside [pylance-release#6720](https://github.com/microsoft/pylance-release/issues/6720)
+-   Bug fix: Pylance is generating invalid type annotations (with misattributed module names) for typing.Any in completions and inlays. [pylance-release#6544](https://github.com/microsoft/pylance-release/issues/6544)
+-   Bug fix: when config file is added, pylance doesn't detect it automatically [pylance-release#6078](https://github.com/microsoft/pylance-release/issues/6078)
+-   Bug fix: Function Docstrings Obscured By Decorators That Return Protocols [pylance-release#5840](https://github.com/microsoft/pylance-release/issues/5840)
+-   Bug fix: Auto import doesn't suggest re-exports in stdlib [pylance-release#5731](https://github.com/microsoft/pylance-release/issues/5731)
+-   Bug fix: String interpolation (f strings) is breaking autocomplete [pylance-release#5659](https://github.com/microsoft/pylance-release/issues/5659)
+-   Enhancement: Creation of `py.typed` is not detected [pylance-release#5648](https://github.com/microsoft/pylance-release/issues/5648)
+-   Enhancement: Previously-checked literals are offered in `match`/`case` [pylance-release#5140](https://github.com/microsoft/pylance-release/issues/5140)
+-   Enhancement: Go-to-definition and find-all-references don't work on TypedDict properties [pylance-release#5138](https://github.com/microsoft/pylance-release/issues/5138)
+-   Enhancement: Pylance doesn't show docstring for pandas [pylance-release#4881](https://github.com/microsoft/pylance-release/issues/4881)
+-   Enhancement: Hover over variable obtained via `__getattr__` should not say it is a `function` [pylance-release#4809](https://github.com/microsoft/pylance-release/issues/4809)
+-   Enhancement: Display default parameter values instead of ellipses [pylance-release#3296](https://github.com/microsoft/pylance-release/issues/3296)
+
+## 2026.1.1 (18 February 2026) Release
+
+Notable changes:
+
+-   Release version that includes changes through the [2025.12.104](https://github.com/microsoft/pylance-release/blob/main/CHANGELOG.md#202512104-10-february-2026-prerelease) prerelease build.
+
+## 2025.12.104 (10 February 2026) PreRelease
+
+Notable changes:
+
+-   Bug fix: Hover isn't working for pytest fixtures [pylance-release#7861](https://github.com/microsoft/pylance-release/issues/7861)
+-   Bug fix: Go to declaration is not working for == [pylance-release#7860](https://github.com/microsoft/pylance-release/issues/7860)
+
+## 2025.12.103 (6 February 2026) PreRelease
+
+Notable changes:
+
+-   Bug fix: add back rename shadown stdlib code action [pylance-release#7850](https://github.com/microsoft/pylance-release/issues/7850)
+-   Bug fix: add extra path doesn't work with execution environment [pylance-release#7847](https://github.com/microsoft/pylance-release/issues/7847)
+-   Bug fix: Custom sorting of import auto-completes to allow `_private` sub-modules and members to be sorted at the end of the list [pylance-release#7401](https://github.com/microsoft/pylance-release/issues/7401)
+-   Bug fix: Docstring tooltips over parameters not displaying for packages which use Python stubs [pylance-release#6777](https://github.com/microsoft/pylance-release/issues/6777)
+-   Bug fix: Pylance autocompletes decorator of the function instead of function itself in inheritance [pylance-release#6450](https://github.com/microsoft/pylance-release/issues/6450)
+-   Bug fix: "Move symbol to..." refactor does not honor Import Format setting. [pylance-release#6440](https://github.com/microsoft/pylance-release/issues/6440)
+-   Enhancement: Offer `self.` completions for methods and attributes [pylance-release#5773](https://github.com/microsoft/pylance-release/issues/5773)
+-   Bug fix: Wrong auto-completion for `TypedDict` keys when assigning to a variable annotated as `Literal` [pylance-release#5652](https://github.com/microsoft/pylance-release/issues/5652)
+-   Bug fix: Rename function must also handle first argument of Annotated if it is string [pylance-release#5600](https://github.com/microsoft/pylance-release/issues/5600)
+-   Bug fix: Auto import grouping doesnt add blank line between groups in specific order [pylance-release#5554](https://github.com/microsoft/pylance-release/issues/5554)
+-   Enhancement: When "Move symbol" code actions are disabled, tell user why the symbol cannot be moved [pylance-release#5551](https://github.com/microsoft/pylance-release/issues/5551)
+-   Bug fix: Overriding `__getattribute__` messes up utility of "Go to Definition" [pylance-release#5421](https://github.com/microsoft/pylance-release/issues/5421)
+-   Bug fix: Descriptor type shown in autocomplete popover is incorrect [pylance-release#5299](https://github.com/microsoft/pylance-release/issues/5299)
+-   Bug fix: Semantic highlighing doesn't differentiate parameter passing by its name from usage inside the function [pylance-release#2913](https://github.com/microsoft/pylance-release/issues/2913)
+
+## 2025.12.102 (28 January 2026) PreRelease
+
+Notable changes:
+
+-   Bug fix: "Cannot find a symbol to move" when moving symbol from/to filename with leading digit [pylance-release#5638](https://github.com/microsoft/pylance-release/issues/5638)
+-   Enhancement: use different default package index depth when requirement/pyproject.toml exists. [pylance-release#6831](https://github.com/microsoft/pylance-release/issues/6831)
+-   Bug fix: add code action to update existing import statements. [pylance-release#6818](https://github.com/microsoft/pylance-release/issues/6818)
+-   Bug fix: Unable to show docstrings and source using aliased import and stub file [pylance-release#6627](https://github.com/microsoft/pylance-release/issues/6627)
+-   Bug fix: `Add XXX to extraPaths` code action adds path to settings.json even a config file is present [pylance-release#6327](https://github.com/microsoft/pylance-release/issues/6327)
+-   Enhancement: Special-case functools.wraps decorator support [pylance-release#2716](https://github.com/microsoft/pylance-release/discussions/2716)
+
+## 2025.12.101 (22 January 2026) PreRelease
+
+Notable changes:
+
+-   Bug fix: Stdlib docs don't support the 'autoTranslateDocStrings' [pylance-release#7831](https://github.com/microsoft/pylance-release/issues/7831)
+-   Bug fix: Pylance completion proposes to implement Protocol, but only methods are being added and not attributes [pylance-release#7528](https://github.com/microsoft/pylance-release/issues/7528)
+-   Bug fix: Pylance does not detect **init** calls on cls argument in class methods [pylance-release#7447](https://github.com/microsoft/pylance-release/issues/7447)
+-   Bug fix: High CPU on starting pylance from get_pytest_options.py [pylance-release#7134](https://github.com/microsoft/pylance-release/issues/7134)
+-   Bug fix: dynamic auto import [pylance-release#7106](https://github.com/microsoft/pylance-release/issues/7106)
+-   Enhancement: Please support autocompletion on String Enums without accessing value attribute [pylance-release#7072](https://github.com/microsoft/pylance-release/issues/7072)
+-   Enhancement: Provide a new feature that let users to filter out certain types from our system so it doesn't show up in any UI [pylance-release#7068](https://github.com/microsoft/pylance-release/issues/7068)
+-   Bug fix: Completion unavailable for properties [pylance-release#6965](https://github.com/microsoft/pylance-release/issues/6965)
+-   Bug fix: Color Python Properties [pylance-release#6958](https://github.com/microsoft/pylance-release/issues/6958)
+-   Bug fix: Double-click to insert variable-length tuple inserts a 1-length tuple if `typing.Tuple` is imported [pylance-release#6932](https://github.com/microsoft/pylance-release/issues/6932)
+
+## 2025.12.100 (13 January 2026) PreRelease
+
+Notable changes:
+
+-   Bug fix: Pylance’s reStructuredText docstring rendering does not handle simple reference names like `text_` [pylance-release#7806](https://github.com/microsoft/pylance-release/issues/7806)
+-   Bug fix: Pylance crashes 5 times in a row and didn't restart again [pylance-release#7785](https://github.com/microsoft/pylance-release/issues/7785)
+-   Bug fix: externally invisible symbols showing up in completion [pylance-release#7781](https://github.com/microsoft/pylance-release/issues/7781)
+-   Bug fix: go to def on named parameter doesnt work [pylance-release#7761](https://github.com/microsoft/pylance-release/issues/7761)
+-   Bug fix: Magic Python textmate changes broke constants [pylance-release#7751](https://github.com/microsoft/pylance-release/issues/7751)
+-   Enhancement: Is it possible to add a feature that allows Python DocStrings to be displayed in a target language (for example, in Chinese), or to utilize Copliot to automatically generate Chinese-language docstrings? [pylance-release#7679](https://github.com/microsoft/pylance-release/issues/7679)
+-   Bug fix: Bug with dunder methods [pylance-release#7660](https://github.com/microsoft/pylance-release/issues/7660)
+-   Bug fix: Editable packages installed with uv are not resolved [pylance-release#7650](https://github.com/microsoft/pylance-release/issues/7650)
+-   Bug fix: enablePytestSupport for files other than test\_\*.py [pylance-release#7603](https://github.com/microsoft/pylance-release/issues/7603)
+-   Bug fix: Pylance doesn't color classes' generic types for 3.12 syntax [pylance-release#7593](https://github.com/microsoft/pylance-release/issues/7593)
+-   Bug fix: Extract variable/method ignores multi-selection [pylance-release#7611](https://github.com/microsoft/pylance-release/issues/7611)
+-   Bug fix: Autocompletion with NoneType instead of None when NoneType is imported, feature of bug? [pylance-release#7452](https://github.com/microsoft/pylance-release/issues/7452)
+-   Bug fix: convert import format code action not working with auto "src" detection [pylance-release#7419](https://github.com/microsoft/pylance-release/issues/7419)
+-   Bug fix: Pylance fails to suggest dunder methods like **getitem** [pylance-release#7408](https://github.com/microsoft/pylance-release/issues/7408)
+-   Bug fix: Incorrect Hover Tooltip Precedence for String Literals (TypedDict Key vs. Module Name) [pylance-release#7253](https://github.com/microsoft/pylance-release/issues/7253)
+-   Bug fix: Automatically figure out index depth for namespace package [pylance-release#7248](https://github.com/microsoft/pylance-release/issues/7248)
+-   Bug fix: Feature Request - full list of available code actions [pylance-release#7163](https://github.com/microsoft/pylance-release/issues/7163)
+-   Bug fix: Pylance "add import" sometimes suggests imports from local files that import the object, instead of just the object's definition [pylance-release#7140](https://github.com/microsoft/pylance-release/issues/7140)
+-   Bug fix: How to change my tmp folder? [pylance-release#7078](https://github.com/microsoft/pylance-release/issues/7078)
+-   Bug fix: "Implement all inherited abstract classes" doesn't handle generic base classes properly [pylance-release#5752](https://github.com/microsoft/pylance-release/issues/5752)
+-   Enhancement: Proposal: Use Nearest Configuration File [pylance-release#5564](https://github.com/microsoft/pylance-release/issues/5564)
+-   Bug fix: Pydantic dataclass objects not correctly recognized anymore if dataclass decorator uses () [pylance-release#7801](https://github.com/microsoft/pylance-release/issues/7801)
+
+Pylance's copy of Pyright has been updated from 1.1.407 to 1.1.408.
+
+-   See Pyright's release notes for details: [1.1.408](https://github.com/microsoft/pyright/releases/tag/1.1.408)
+
+## 2025.10.100 (11 December 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Docstring generation can't be turned off [pylance-release#7767](https://github.com/microsoft/pylance-release/issues/7767)
+-   Bug fix: Disable tagged hints no longer works [pylance-release#7765](https://github.com/microsoft/pylance-release/issues/7765)
+-   Enhancement: Render local figures in DocStrings [pylance-release#7755](https://github.com/microsoft/pylance-release/issues/7755)
+-   Bug fix: Implement abstract class with Copilot is no longer working [pylance-release#7689](https://github.com/microsoft/pylance-release/issues/7689)
+-   Enhancement: offer to add `**/.venv` to `exclude` if user has explicit `exclude` but `.venv` is not part of it and pylance think it is part of user workspace [pylance-release#4777](https://github.com/microsoft/pylance-release/issues/4777)
+-   Bug fix: Pylance shows non-public exports in completion suggestions [pylance-release#4059](https://github.com/microsoft/pylance-release/issues/4059)
+
+## 2025.10.4 (4 December 2025) Release
+
+Notable changes:
+
+-   Bug fix: **new** Override in Parent Class Prevents "Go to Definition" on Direct Call, but Works on Assigned Variable [pylance-release#7759](https://github.com/microsoft/pylance-release/issues/7759)
+-   Bug fix: Hover result doesn't match inline hint result for pytest fixture decorated functions [pylance-release#7758](https://github.com/microsoft/pylance-release/issues/7758)
+-   Bug fix: Refactoring commands not found [pylance-release#7749](https://github.com/microsoft/pylance-release/issues/7749)
+
+## 2025.10.3 (1 December 2025) Release
+
+Notable changes:
+
+-   This release builds on version 2025.10.1 with additional bug fixes that address the issues listed in 2025.10.2 (which was a rollback release).
+
+## 2025.10.2 (26 November 2025) Release
+
+This is a rollback to 2025.9.1. Changes from 2025.9.100 to 2025.10.1 have been reverted.
+
+Notable changes:
+
+-   Bug fix: Pylance 2025.10.1 no longer detects workspace or PEP 420 namespace packages after update [pylance-release#7737](https://github.com/microsoft/pylance-release/issues/7737)
+-   Bug fix: Crash when importing inherited TypedDict [pylance-release#7736](https://github.com/microsoft/pylance-release/issues/7736)
+-   Bug fix: [vscode-extension] 2025.10.1 failed upon starting [pylance-release#7735](https://github.com/microsoft/pylance-release/issues/7735)
+-   Bug fix: Error: command 'pylance.registerNotebookStartupCommands' already exists [pylance-release#7734](https://github.com/microsoft/pylance-release/issues/7734)
+
+## 2025.10.1 (24 November 2025) Release
+
+Notable changes:
+
+-   Release version that includes changes through the [2025.9.104](https://github.com/microsoft/pylance-release/blob/main/CHANGELOG.md#20259104-19-november-2025-prerelease) prerelease build.
+
+## 2025.9.104 (19 November 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Crash with inherited TypedDict [pylance-release#7719](https://github.com/microsoft/pylance-release/issues/7719)
+
+## 2025.9.103 (18 November 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Resolved issue where the precomputed Copilot context provider was not functioning correctly.
+
+## 2025.9.102 (17 November 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Can't see my types [pylance-release#7714](https://github.com/microsoft/pylance-release/issues/7714)
+
+## 2025.9.101 (13 November 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Make Pylance efficient for monorepos (multi-root workspaces) [pylance-release#7666](https://github.com/microsoft/pylance-release/issues/7666)
+-   Bug fix: Pylance crashes in multi-root workspace [pylance-release#7651](https://github.com/microsoft/pylance-release/issues/7651)
+-   Bug fix: Keyword-only separator (\*) incorrectly rendered as positional-only separator (/) in function hover tooltip [pylance-release#7571](https://github.com/microsoft/pylance-release/issues/7571)
+-   Bug fix: How to explicitly specify that Pylance only scans specific a few directories in a large multi-root workspace [pylance-release#5794](https://github.com/microsoft/pylance-release/issues/5794)
+
+## 2025.9.100 (3 November 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Pylance using outdated pandas stubs [pylance-release#7675](https://github.com/microsoft/pylance-release/issues/7675)
+
+Pylance's copy of Pyright has been updated from 1.1.406 to 1.1.407.
+
+-   See Pyright's release notes for details: [1.1.407](https://github.com/microsoft/pyright/releases/tag/1.1.407)
+
+## 2025.9.1 (21 October 2025) Release
+
+Notable changes:
+
+-   Release version that includes changes through the [2025.8.100](https://github.com/microsoft/pylance-release/blob/main/CHANGELOG.md#20258100-9-october-2025-prerelease) prerelease build.
+
+## 2025.8.100 (9 October 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Python issues reported for non-existent `__main__.py.git` [pylance-release#7584](https://github.com/microsoft/pylance-release/issues/7584)
+-   Bug fix: Pylance keeps asking for access to the language models when rejected [pylance-release#7566](https://github.com/microsoft/pylance-release/issues/7566)
+
+## 2025.8.3 (29 September 2025) Release
+
+Notable changes:
+
+-   Changes for internal customers and minor bug fixes.
+
+## 2025.8.2 (18 September 2025) Release
+
+Notable changes:
+
+-   Bug fix: Diagnostics for closed files not cleared in "openFilesOnly" mode (regression in 2025.8.1) [pylance-release#7565](https://github.com/microsoft/pylance-release/issues/7565)
+-   Bug fix: `python.analysis.extraPaths` not working for directories containing symlinks [pylance-release#7564](https://github.com/microsoft/pylance-release/issues/7564)
+-   Bug fix: Why not listen on 127.0.0.1 instead of randomly opening a port for 0.0.0.0, which poses a security risk [pylance-release#7523](https://github.com/microsoft/pylance-release/issues/7523)
+
+## 2025.8.1 (16 September 2025) Release
+
+Notable changes:
+
+-   Release version that includes changes through the [2025.7.104](https://github.com/microsoft/pylance-release/blob/main/CHANGELOG.md#20257104-10-september-2025-prerelease) prerelease build.
+
+## 2025.7.104 (10 September 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: In diagnosticMode 'workspace' adding a package doesn't refresh the errors [pylance-release#7546](https://github.com/microsoft/pylance-release/issues/7546)
+
+## 2025.7.103 (8 September 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Memory-leak with the presence of `__builtins__.pyi` [pylance-release#7499](https://github.com/microsoft/pylance-release/issues/7499)
+-   Bug fix: Pylance MCP server often fails to start [pylance-release#7424](https://github.com/microsoft/pylance-release/issues/7424)
+-   Bug fix: Error occurred on priorityQueueBackgroundRunner background thread: {"code":"ERR_WORKER_OUT_OF_MEMORY"} [pylance-release#7400](https://github.com/microsoft/pylance-release/issues/7400)
+-   Bug fix: TypedDict hover text does not show docstrings for inherited key type hints [pylance-release#5006](https://github.com/microsoft/pylance-release/issues/5006)
+
+Pylance's copy of Pyright has been updated from 1.1.403 to 1.1.405.
+
+-   See Pyright's release notes for details: [1.1.404](https://github.com/microsoft/pyright/releases/tag/1.1.404), [1.1.405](https://github.com/microsoft/pyright/releases/tag/1.1.405)
+
+## 2025.7.102 (13 August 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Typing pytest's fixtures is not usable inside fixtures [pylance-release#7347](https://github.com/microsoft/pylance-release/issues/7347)
+
+## 2025.7.101 (5 August 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Browser version failing gathering semantic tokens.
+
+## 2025.7.100 (30 July 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Python extension not starting Pylance [vscode-python#25301](https://github.com/microsoft/vscode-python/issues/25301)
+
+## 2025.7.1 (24 July 2025) Release
+
+Notable changes:
+
+-   Release version that includes changes through the [2025.6.106](https://github.com/microsoft/pylance-release/blob/main/CHANGELOG.md#20256106-18-july-2025-prerelease) prerelease build.
+
+## 2025.6.106 (18 July 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Pylance MCP server often fails to start [pylance-release#7424](https://github.com/microsoft/pylance-release/issues/7424)
+
+## 2025.6.103 (15 July 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Added a few MCP tools for pylance [pylance-release#7420](https://github.com/microsoft/pylance-release/issues/7420)
+
+## 2025.6.102 (10 July 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Python snippet is crashing a language server [pylance-release#7399](https://github.com/microsoft/pylance-release/issues/7399)
+-   Bug fix: PEP 695-style type variables report `[object Promise]` on hover-over [pylance-release#7391](https://github.com/microsoft/pylance-release/issues/7391)
+
+Pylance's copy of Pyright has been updated from 1.1.402 to 1.1.403.
+
+-   See Pyright's release notes for details: [1.1.403](https://github.com/microsoft/pyright/releases/tag/1.1.403)
+
+## 2025.6.101 (2 July 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Typing pytest's fixtures is not usable inside fixtures [pylance-release#7347](https://github.com/microsoft/pylance-release/issues/7347)
+-   Bug fix: Add type ignore code action titles are not localized [pylance-release#7341](https://github.com/microsoft/pylance-release/issues/7341)
+-   Bug fix: Searching for source files multiple times at startup [pylance-release#7331](https://github.com/microsoft/pylance-release/issues/7331)
+-   Enhancement: "Expand selection" can't select string without quotes in multiword strings [pylance-release#7260](https://github.com/microsoft/pylance-release/issues/7260)
+-   Enhancement: Suggest inserting `# pyright: ignore` without `enableTypeIgnoreComments` [pylance-release#7220](https://github.com/microsoft/pylance-release/issues/7220)
+-   Enhancement: Show docstring completion on """ [pylance-release#6641](https://github.com/microsoft/pylance-release/issues/6641)
+-   Bug fix: Bundled type hints for lxml are inconsistent with source, lxml-stubs [pylance-release#5827](https://github.com/microsoft/pylance-release/issues/5827)
+
+## 2025.6.100 (19 June 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Hovering over `str` call shows docstring for `object` class [pylance-release#7333](https://github.com/microsoft/pylance-release/issues/7333)
+-   Bug fix: Turning off auto import still allows auto import completions to happen [pylance-release#7302](https://github.com/microsoft/pylance-release/issues/7302)
+-   Bug fix: Docstring Generation triggered by completion should use tooltip [pylance-release#6647](https://github.com/microsoft/pylance-release/issues/6647)
+-   Bug fix: Generated docstring has empty `:type` for parameters annotated with generic types [pylance-release#6519](https://github.com/microsoft/pylance-release/issues/6519)
+-   Bug fix: Generated docstring should have leading/trailing `"""` on their own lines [pylance-release#6471](https://github.com/microsoft/pylance-release/issues/6471)
+-   Bug fix: Generated docstring should not include `:type` for unannotated parameters [pylance-release#6469](https://github.com/microsoft/pylance-release/issues/6469)
+-   Bug fix: Pylance using broken 1.1.401 release of pyright [pylance-release#7319](https://github.com/microsoft/pylance-release/issues/7319)
+
+Pylance's copy of Pyright has been updated from 1.1.401 to 1.1.402.
+
+-   See Pyright's release notes for details: [1.1.402](https://github.com/microsoft/pyright/releases/tag/1.1.402)
+
+## 2025.6.2 (25 June 2025) Release
+
+Notable changes:
+
+-   Bug fix: Update Pyright to 1.1.402 [pylance-release#7319](https://github.com/microsoft/pylance-release/issues/7319)
+
+Pylance's copy of Pyright has been updated from 1.1.401 to 1.1.402.
+
+-   See Pyright's release notes for details: [1.1.402](https://github.com/microsoft/pyright/releases/tag/1.1.402)
+
+## 2025.6.1 (12 June 2025) Release
+
+Notable changes:
+
+-   Release version that includes changes through the [2025.5.103](https://github.com/microsoft/pylance-release/blob/main/CHANGELOG.md#20255103-9-june-2025-prerelease) prerelease build.
+
+## 2025.5.103 (9 June 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Improve semantic token perf [pylance-release#7312](https://github.com/microsoft/pylance-release/issues/7312)
+
+## 2025.5.102 (9 June 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Slow semantic token colouring on scroll [pylance-release#7278](https://github.com/microsoft/pylance-release/issues/7278)
+-   Bug fix: Pylance file analysis performance has degraded recently [pylance-release#7276](https://github.com/microsoft/pylance-release/issues/7276)
+
+## 2025.5.101 (3 June 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: UV generated project has no completions [pylance-release#7242](https://github.com/microsoft/pylance-release/issues/7242)
+-   Bug fix: Inserting inlay return types doesn't recognize `Callable` as imported symbol and always inserts it as a comment [pylance-release#7207](https://github.com/microsoft/pylance-release/issues/7207)
+
+Pylance's copy of Pyright has been updated from 1.1.400 to 1.1.401.
+
+-   See Pyright's release notes for details: [1.1.401](https://github.com/microsoft/pyright/releases/tag/1.1.401)
+
+## 2025.5.100 (15 May 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: python.analysis.autoFormatStrings settings should work in python notebook cells as well as plain .py files [pylance-release#7210](https://github.com/microsoft/pylance-release/issues/7210)
+-   Bug fix: VSCode.dev can't read files in sync server mode [pylance-release#7203](https://github.com/microsoft/pylance-release/issues/7203)
+-   Bug fix: Report Issue command fails to auth with GH and therefore doesn't upload big log [pylance-release#7177](https://github.com/microsoft/pylance-release/issues/7177)
+
+## 2025.5.1 (14 May 2025) Release
+
+Notable changes:
+
+-   Release version that includes changes through the [2025.4.104](https://github.com/microsoft/pylance-release/blob/main/CHANGELOG.md#20254104-9-may-2025-prerelease) prerelease build.
+-   Bug fix: Crash when activating Pylance in untrusted workspace [pylance-release#7214](https://github.com/microsoft/pylance-release/issues/7214)
+
+## 2025.4.104 (9 May 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Recent problem with mangled syntax highlighting (2025.4.103) [pylance-release#7190](https://github.com/microsoft/pylance-release/issues/7190)
+
+## 2025.4.103 (6 May 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Kernel selection events don't fire if the Python Environment manager is installed [pylance-release#7175](https://github.com/microsoft/pylance-release/issues/7175)
+-   Enhancement: Move symbol to new file. Missing typing.Self imports [pylance-release#7138](https://github.com/microsoft/pylance-release/issues/7138)
+-   Bug fix: Move symbol to new file. Incorrect import statement generated in new file [pylance-release#7137](https://github.com/microsoft/pylance-release/issues/7137)
+
+## 2025.4.102 (30 April 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Auto Import fails on symbols starting with Umlaut [pylance-release#7146](https://github.com/microsoft/pylance-release/issues/7146)
+-   Bug fix: Forever "... files and ... cells to analyze" [pylance-release#7087](https://github.com/microsoft/pylance-release/issues/7087)
+
+## 2025.4.101 (23 April 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: `code actions with copilot` not working when copilot chat is not signed in [pylance-release#7142](https://github.com/microsoft/pylance-release/issues/7142)
+-   Bug fix: Wrong french translation [pylance-release#6758](https://github.com/microsoft/pylance-release/issues/6758)
+-   Enhancement: Auto format strings doesn't work for `r` strings [pylance-release#5703](https://github.com/microsoft/pylance-release/issues/5703)
+
+Pylance's copy of Pyright has been updated from 1.1.399 to 1.1.400.
+
+-   See Pyright's release notes for details: [1.1.400](https://github.com/microsoft/pyright/releases/tag/1.1.400)
+
+## 2025.4.100 (9 April 2025) PreRelease
+
+Notable changes:
+
+-   Enhancement: Invoke color picker with shortcut [pylance-release#6761](https://github.com/microsoft/pylance-release/issues/6761)
+-   Bug fix: Pylance crashes when there is a star import from a local module in `__builtins__.pyi` [pylance-release#7095](https://github.com/microsoft/pylance-release/issues/7095)
+
+Pylance's copy of Pyright has been updated from 1.1.398 to 1.1.399.
+
+-   See Pyright's release notes for details: [1.1.399](https://github.com/microsoft/pyright/releases/tag/1.1.399)
+
+## 2025.4.1 (2 April 2025) Release
+
+Notable changes:
+
+-   Release version that includes changes through the [2025.3.105](https://github.com/microsoft/pylance-release/blob/main/CHANGELOG.md#20253105-31-march-2025-prerelease) prerelease build.
+
+## 2025.3.105 (31 March 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Virtual workspaces seem to have limited setting set (like the browser version) [pylance-release#5394](https://github.com/microsoft/pylance-release/issues/5394)
+
+## 2025.3.104 (27 March 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Support custom schema with '.py' extension [pylance-release#7055](https://github.com/microsoft/pylance-release/issues/7055)
+-   Bug fix: Unstable import resolution in jupyter notebook [pylance-release#7045](https://github.com/microsoft/pylance-release/issues/7045)
+-   Enhancement: Allow setting --max-old-space-size when using python.analysis.nodeExecutable [pylance-release#5820](https://github.com/microsoft/pylance-release/issues/5820)
+-   Bug fix: variable is reported as not accessed when it's used only in f-strings and the string is a function param [pylance-release#7054](https://github.com/microsoft/pylance-release/issues/7054)
+
+Pylance's copy of Pyright has been updated from 1.1.397 to 1.1.398.
+
+-   See Pyright's release notes for details: [1.1.398](https://github.com/microsoft/pyright/releases/tag/1.1.398)
+
+## 2025.3.103 (20 March 2025) PreRelease
+
+Pylance's copy of Pyright has been updated from 1.1.396 to 1.1.397.
+
+-   See Pyright's release notes for details: [1.1.397](https://github.com/microsoft/pyright/releases/tag/1.1.397)
+
+## 2025.3.2 (13 March 2025) Release
+
+Notable changes:
+
+-   Bug fix: Fix crash when pylance is used with old copilot extension.
+
+## 2025.3.102 (13 March 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Fix crash when pylance is used with old copilot extension.
+
+## 2025.3.101 (12 March 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Hitting enter after the first part of a multiline string generates invalid quotes [pylance-release#6961](https://github.com/microsoft/pylance-release/issues/6961)
+-   Bug fix: [Bug] Function parentheses autocomplete does not recognize existing parentheses [pylance-release#3032](https://github.com/microsoft/pylance-release/issues/3032)
+-   Bug fix: Inaccurate translation of "Auto-Import Completions" in zh-cn [pylance-release#6781](https://github.com/microsoft/pylance-release/issues/6781)
+
+## 2025.3.100 (6 March 2025) PreRelease
+
+Notable changes:
+
+-   Testing release pipeline.
+
+## 2025.3.1 (5 March 2025) Release
+
+Notable changes:
+
+-   Release version that includes changes through the [2025.2.103](https://github.com/microsoft/pylance-release/blob/main/CHANGELOG.md#20252103-3-march-2025-prerelease) prerelease build.
+-   Enhancement: Add \ when adding line breaks in strings in the middle of assignments [pylance-release#7002](https://github.com/microsoft/pylance-release/issues/7002)
+
+## 2025.2.103 (3 March 2025) PreRelease
+
+Pylance's copy of Pyright has been updated from 1.1.395 to 1.1.396.
+
+-   See Pyright's release notes for details: [1.1.396](https://github.com/microsoft/pyright/releases/tag/1.1.396)
+
+## 2025.2.102 (27 February 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Crash in pylance when using 'editable' install setting [pylance-release#6987](https://github.com/microsoft/pylance-release/issues/6987)
+-   Bug fix: `reportAttributeAccessIssue` on Hugging Face `transformers` top-level attributes only in Pre-Release [pylance-release#6966](https://github.com/microsoft/pylance-release/issues/6966)
+
+Pylance's copy of Pyright has been updated from 1.1.394 to 1.1.395.
+
+-   See Pyright's release notes for details: [1.1.395](https://github.com/microsoft/pyright/releases/tag/1.1.395)
+
+## 2025.2.101 (20 February 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: ERROR: Pylance failed to parse docstring at index 1 [pylance-release#6952](https://github.com/microsoft/pylance-release/issues/6952)
+-   Bug fix: Pylance failed to parse docstring [pylance-release#6951](https://github.com/microsoft/pylance-release/issues/6951)
+-   Bug fix: Unparseable docstrings should fall back to the old docstring parser [pylance-release#6494](https://github.com/microsoft/pylance-release/issues/6494)
+
+## 2025.2.100 (13 February 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: Semantic Highlighting: Variables of instances with **call** method get semantic token "function" since version 2025.2.1 [pylance-release#6924](https://github.com/microsoft/pylance-release/issues/6924)
+-   Bug fix: Semantic Highlighting: How to correctly typehint method decorator which changes argument/return types, making it still recognized as a method [pylance-release#6921](https://github.com/microsoft/pylance-release/issues/6921)
+-   Enhancement: Automatically add " when breaking long strings [pylance-release#6805](https://github.com/microsoft/pylance-release/issues/6805)
+-   Bug fix: Get pull diagnostics working = Diagnostics from open files sometime not cleared up when file is closed. [pylance-release#5402](https://github.com/microsoft/pylance-release/issues/5402)
+-   Bug fix: Semantic Highlighting for Class Method created by assigning method is wrongly coloured as `property` [pylance-release#5111](https://github.com/microsoft/pylance-release/issues/5111)
+-   Bug fix: Could not rename all references when using new Generic syntax [pylance-release#6893](https://github.com/microsoft/pylance-release/issues/6893)
+
+Pylance's copy of Pyright has been updated from 1.1.393 to 1.1.394.
+
+-   See Pyright's release notes for details: [1.1.394](https://github.com/microsoft/pyright/releases/tag/1.1.394)
+
+## 2025.2.1 (5 February 2025) Release
+
+Notable changes:
+
+-   Release version that includes changes through the [2025.1.102](https://github.com/microsoft/pylance-release/blob/main/CHANGELOG.md#20251102-29-january-2025-prerelease) prerelease build.
+
+## 2025.1.102 (29 January 2025) PreRelease
+
+Pylance's copy of Pyright has been updated from 1.1.392 to 1.1.393.
+
+-   See Pyright's release notes for details: [1.1.393](https://github.com/microsoft/pyright/releases/tag/1.1.393)
+
+## 2025.1.101 (22 January 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: go to implementation should find implementation of all sub types transitively. [pylance-release#6775](https://github.com/microsoft/pylance-release/issues/6775)
+
+## 2025.1.100 (15 January 2025) PreRelease
+
+Notable changes:
+
+-   Bug fix: importing class from wrong module [pylance-release#6843](https://github.com/microsoft/pylance-release/issues/6843)
+-   Bug fix: "generateDocstring" in AI code action doesn't automatically pop [pylance-release#6766](https://github.com/microsoft/pylance-release/issues/6766)
+-   Bug fix: NewType is not indexed [pylance-release#6601](https://github.com/microsoft/pylance-release/issues/6601)
+-   Enhancement: Add semantic token modifiers to callable variables. [pylance-release#5841](https://github.com/microsoft/pylance-release/issues/5841)
+-   Enhancement: Syntax highlighting for PEP 695: Type Parameter Syntax [pylance-release#5541](https://github.com/microsoft/pylance-release/issues/5541)
+-   Enhancement: Improve semantic highlighting of `TypeAlias` [pylance-release#3100](https://github.com/microsoft/pylance-release/issues/3100)
+-   Bug fix: Final annotation is not recognized across notebook cells [pylance-release#6455](https://github.com/microsoft/pylance-release/issues/6455)
+
+Pylance's copy of Pyright has been updated from 1.1.390 to 1.1.392.
+
+-   See Pyright's release notes for details: [1.1.391](https://github.com/microsoft/pyright/releases/tag/1.1.391), [1.1.392](https://github.com/microsoft/pyright/releases/tag/1.1.392)
+
+## 2024.12.100 (16 December 2024) PreRelease
+
+Notable changes:
+
+-   Bug fix: Return type of generated docstrings is Any when it should not be [pylance-release#6745](https://github.com/microsoft/pylance-release/issues/6745)
+-   Bug fix: Generated docstrings return type could be narrowed [pylance-release#6704](https://github.com/microsoft/pylance-release/issues/6704)
+-   Bug fix: Make pass through settings descriptions to adopt inline code [pylance-release#6757](https://github.com/microsoft/pylance-release/issues/6757)
+-   Enhancement: Support go-to-implementation [pylance-release#4329](https://github.com/microsoft/pylance-release/issues/4329)
+
+Pylance's copy of Pyright has been updated from 1.1.389 to 1.1.390.
+
+-   See Pyright's release notes for details: [1.1.390](https://github.com/microsoft/pyright/releases/tag/1.1.390)
+
+## 2024.12.1 (5 December 2024) Release
+
+Notable changes:
+
+-   Release version that includes changes through the [2024.11.102](https://github.com/microsoft/pylance-release/blob/main/CHANGELOG.md#202411102-26-november-2024-prerelease) prerelease build.
+
+## 2024.11.102 (26 November 2024) PreRelease
+
+Notable changes:
+
+-   Enhancement: Updated pandas stubs
+
+## 2024.11.101 (19 November 2024) PreRelease
+
+Notable changes:
+
+-   Bug fix: Generated docstring does not include `:rtype` when return type annotation is present [pylance-release#6470](https://github.com/microsoft/pylance-release/issues/6470)
+-   Bug fix: `inlineChat.viewInChat` command from notebook will cause pylance to crash [pylance-release#6454](https://github.com/microsoft/pylance-release/issues/6454)
+-   Enhancement: Offer different pylance modes to enable light vs full IntelliSense experience [pylance-release#5434](https://github.com/microsoft/pylance-release/issues/5434)
+
+Pylance's copy of Pyright has been updated from 1.1.388 to 1.1.389.
+
+-   See Pyright's release notes for details: [1.1.389](https://github.com/microsoft/pyright/releases/tag/1.1.389)
+
+## 2024.11.100 (6 November 2024) PreRelease
+
+Notable changes:
+
+-   Enhancement: Docstring templating [pylance-release#5944](https://github.com/microsoft/pylance-release/issues/5944)
+-   Enhancement: Remove return type from **init** override member completion [pylance-release#5367](https://github.com/microsoft/pylance-release/issues/5367)
+-   Enhancement: semantic highlight and hints for a TypedDict's get function. [pylance-release#4098](https://github.com/microsoft/pylance-release/issues/4098)
+
+Pylance's copy of Pyright has been updated from 1.1.386 to 1.1.388.
+
+-   See Pyright's release notes for details: [1.1.387](https://github.com/microsoft/pyright/releases/tag/1.1.387), [1.1.388](https://github.com/microsoft/pyright/releases/tag/1.1.388)
+
+## 2024.11.3 (21 November 2024) Release
+
+Notable changes:
+
+-   Bug fix: make sure webpack can import all packages.
+
+## 2024.11.2 (13 November 2024) Release
+
+Notable changes:
+
+-   Bug fix: Remove unicode character class entries in regex's for pylance-server package.
+
+## 2024.11.1 (4 November 2024) Release
+
+Notable changes:
+
+-   Release version that includes changes through the [2024.10.104](https://github.com/microsoft/pylance-release/blob/main/CHANGELOG.md#202410104-31-october-2024-prerelease) prerelease build.
+
+## 2024.10.104 (31 October 2024) PreRelease
+
+Notable changes:
+
+-   Bug fix: Regression: pre-release fails to parse `pyproject.toml` with comments [pylance-release#6621](https://github.com/microsoft/pylance-release/issues/6621)
+
+## 2024.10.103 (28 October 2024) PreRelease
+
+Notable changes:
+
+-   Bug fix: Docstring parsing is causing completions to be slow
+
+## 2024.10.102 (24 October 2024) PreRelease
+
+Notable changes:
+
+-   Enhancement: Added "python.analysis.displayEnglishDiagnostics" to disable localized translations of technical error messages or terms [pylance-release#6265](https://github.com/microsoft/pylance-release/issues/6265)
+-   Enhancement: Add a "fold all docstrings" command [pylance-release#4677](https://github.com/microsoft/pylance-release/issues/4677)
+
+Pylance's copy of Pyright has been updated from 1.1.385 to 1.1.386.
+
+-   See Pyright's release notes for details: [1.1.386](https://github.com/microsoft/pyright/releases/tag/1.1.386)
+
+## 2024.10.101 (17 October 2024) PreRelease
+
+Notable changes:
+
+Pylance's copy of Pyright has been updated from 1.1.384 to 1.1.385.
+
+-   See Pyright's release notes for details: [1.1.385](https://github.com/microsoft/pyright/releases/tag/1.1.385)
+
+## 2024.10.100 (10 October 2024) PreRelease
+
+Notable changes:
+
+-   Bug fix: Multiline parameter docstrings are truncated when parsed [pylance-release#6524](https://github.com/microsoft/pylance-release/issues/6524)
+-   Bug fix: python.analysis.typeEvaluation.xxx is not marked in `settings.json` when `pyrightconfig.json` exists [pylance-release#6498](https://github.com/microsoft/pylance-release/issues/6498)
+-   Bug fix: Don't show settingsNotOverridable if vscode settings file has a larger scope than the current project [pylance-release#6428](https://github.com/microsoft/pylance-release/issues/6428)
+-   Enhancement: typeCheckingMode button only toggles between `off` and `basic` [pylance-release#6080](https://github.com/microsoft/pylance-release/issues/6080)
+-   Bug fix: Dataclass fields that use `converter` don't have expected semantic tokens [pylance-release#6525](https://github.com/microsoft/pylance-release/issues/6525)
+
+Pylance's copy of Pyright has been updated from 1.1.382 to 1.1.384.
+
+-   See Pyright's release notes for details: [1.1.383](https://github.com/microsoft/pyright/releases/tag/1.1.383), [1.1.384](https://github.com/microsoft/pyright/releases/tag/1.1.384)
+
+## 2024.10.1 (7 October 2024) Release
+
+Notable changes:
+
+-   Release version that includes changes through the [2024.9.104](https://github.com/microsoft/pylance-release/blob/main/CHANGELOG.md#20249104-3-october-2024-prerelease) prerelease build.
+
+## 2024.9.104 (3 October 2024) PreRelease
+
+Notable changes:
+
+-   Bug fix: Crash telemetry fix
+
+## 2024.9.103 (2 October 2024) PreRelease
+
+Notable changes:
+
+-   Bug fix: pylance crash when notebook is opened while interactive window is opened. [pylance-release#6502](https://github.com/microsoft/pylance-release/issues/6502)
+-   Bug fix: File analysis runs indefinitely after upgrading to v2024.9.1 [pylance-release#6386](https://github.com/microsoft/pylance-release/issues/6386)
+-   Bug fix: pylance can't restart: Error: LanguageStatusItem with id 'python.analysis.typeCheckingMode' ALREADY exists [pylance-release#6378](https://github.com/microsoft/pylance-release/issues/6378)
+
+## 2024.9.102 (26 September 2024) PreRelease
+
+Notable changes:
+
+-   Bug fix: Generic type aliases show two inlay hints [pylance-release#6427](https://github.com/microsoft/pylance-release/issues/6427)
+-   Bug fix: Pyright/Pylance inconsistency: Unknown import symbol sklearn [pylance-release#6410](https://github.com/microsoft/pylance-release/issues/6410)
+-   Enhancement: Importing from tests prefers deeper imports over package entry-point [pylance-release#5650](https://github.com/microsoft/pylance-release/issues/5650)
+-   Bug fix: Autoimport from module, not directly from file [pylance-release#4065](https://github.com/microsoft/pylance-release/issues/4065)
+-   Enhancement: "Quick Fix" doesn't suggest `__init__.py` imports [pylance-release#5231](https://github.com/microsoft/pylance-release/issues/5231)
+
+Pylance's copy of Pyright has been updated from 1.1.381 to 1.1.382.
+
+-   See Pyright's release notes for details: [1.1.382](https://github.com/microsoft/pyright/releases/tag/1.1.382)
+
+## 2024.9.101 (18 September 2024) PreRelease
+
+Notable changes:
+
+-   Bug fix: `NoReturn` behaving unexpectedly after using the decorator with added type annotation [pylance-release#6391](https://github.com/microsoft/pylance-release/issues/6391)
+-   Bug fix: Recent pylance is striking out `Union` imports as deprecated [pylance-release#6390](https://github.com/microsoft/pylance-release/issues/6390)
+
+Pylance's copy of Pyright has been updated from 1.1.380 to 1.1.381.
+
+-   See Pyright's release notes for details: [1.1.381](https://github.com/microsoft/pyright/releases/tag/1.1.381)
+
+## 2024.9.100 (12 September 2024) PreRelease
+
+Notable changes:
+
+-   Bug fix: Pylance crashes when using the interactive window [pylance-release#6357](https://github.com/microsoft/pylance-release/issues/6357)
+-   Bug fix: No Syntax Highlighting on v2024.14.0 [pylance-release#6358](https://github.com/microsoft/pylance-release/issues/6358)
+-   Enhancement: Goto def on inlay hints doesn't distinguish sub types [pylance-release#6346](https://github.com/microsoft/pylance-release/issues/6346)
+-   Bug fix: Warnings are not shown for non-overridable settings when a config file is present in a multi-root workspace scenario [pylance-release#6338](https://github.com/microsoft/pylance-release/issues/6338)
+-   Bug fix: Pylance with a multi-root workspace [pylance-release#6318](https://github.com/microsoft/pylance-release/issues/6318)
+-   Bug fix: Some localized strings have over-localized Python keywords [pylance-release#6035](https://github.com/microsoft/pylance-release/issues/6035)
+-   Bug fix: Pylance slows down when using the vulkan library [pylance-release#6351](https://github.com/microsoft/pylance-release/issues/6351)
+
+Pylance's copy of Pyright has been updated from 1.1.378 to 1.1.380.
+
+-   See Pyright's release notes for details: [1.1.379](https://github.com/microsoft/pyright/releases/tag/1.1.379), [1.1.380](https://github.com/microsoft/pyright/releases/tag/1.1.380)
+
+## 2024.9.2 (20 September 2024) Release
+
+Notable changes:
+
+-   Bug fix: Pylance crashes when using the interactive window [pylance-release#6357](https://github.com/microsoft/pylance-release/issues/6357)
+
+## 2024.9.1 (9 September 2024) Release
+
+Notable changes:
+
+-   Release version that includes changes through the [2024.8.104](https://github.com/microsoft/pylance-release/blob/main/CHANGELOG.md#20248104-28-august-2024-prerelease) prerelease build.
+
+## 2024.8.104 (28 August 2024) PreRelease
+
+Notable changes:
+
+-   Bug fix: "python.analysis.diagnosticMode" should be allowed even when "pyproject.toml" exists [pylance-release#6314](https://github.com/microsoft/pylance-release/issues/6314)
+
+Pylance's copy of Pyright has been updated from 1.1.377 to 1.1.378.
+
+-   See Pyright's release notes for details: [1.1.378](https://github.com/microsoft/pyright/releases/tag/1.1.378)
+
+## 2024.8.103 (27 August 2024) PreRelease
+
+Functionally identical to 2024.8.102.
+
+## 2024.8.102 (27 August 2024) PreRelease
+
+Notable changes:
+
+-   Bug fix: Error thrown from py lang server from a jupyter notebook on insiders.vscode.dev [pylance-release#6307](https://github.com/microsoft/pylance-release/issues/6307)
+-   Bug fix: Pylance's auto-completion does not work properly in Jupyter [pylance-release#6294](https://github.com/microsoft/pylance-release/issues/6294)
+-   Bug fix: Tooltip not being rendered with python.analysis.supportRestructuredText turned on. [pylance-release#6284](https://github.com/microsoft/pylance-release/issues/6284)
+-   Bug fix: pylance crashing with cannot read properties of undefined (wsl) [pylance-release#6263](https://github.com/microsoft/pylance-release/issues/6263)
+
+Pylance's copy of Pyright has been updated from 1.1.375 to 1.1.377.
+
+-   See Pyright's release notes for details: [1.1.376](https://github.com/microsoft/pyright/releases/tag/1.1.376), [1.1.377](https://github.com/microsoft/pyright/releases/tag/1.1.377)
+
+## 2024.8.101 (12 August 2024) PreRelease
+
+Notable changes:
+
+-   Bug fix: Pylance ins`t accessing fixture from main conftest [pylance-release#6249](https://github.com/microsoft/pylance-release/issues/6249)
+-   Bug fix: Notification of breaking api change with v1.92 release of VS Code [pylance-release#6115](https://github.com/microsoft/pylance-release/issues/6115)
+-   Enhancement: Feature request: Support 'go to def' and interacting with inlay hint components [pylance-release#5210](https://github.com/microsoft/pylance-release/issues/5210)
+-   Bug fix: TypeError: Cannot read properties of undefined (reading 'fileInfo') [pylance-release#6234](https://github.com/microsoft/pylance-release/issues/6234)
+
+## 2024.8.100 (9 August 2024) PreRelease
+
+Notable changes:
+
+-   Bug fix: Failed to parse (some) docstrings that contain Markdown code since 2024.6.100 [pylance-release#6225](https://github.com/microsoft/pylance-release/issues/6225)
+-   Bug fix: Sphinx Style Docstring Incorrectly Rendering Nested Parameters Lists [pylance-release#6224](https://github.com/microsoft/pylance-release/issues/6224)
+-   Bug fix: Inline suggestions not working if bracket not closed [pylance-release#6188](https://github.com/microsoft/pylance-release/issues/6188)
+
+Pylance's copy of Pyright has been updated from 1.1.373 to 1.1.375.
+
+-   See Pyright's release notes for details: [1.1.374](https://github.com/microsoft/pyright/releases/tag/1.1.374), [1.1.375](https://github.com/microsoft/pyright/releases/tag/1.1.375)
+
+## 2024.8.2 (26 August 2024) Release
+
+Notable changes:
+
+-   Bug fix: TypeError: Cannot read properties of undefined (reading 'fileInfo') [pylance-release#6234](https://github.com/microsoft/pylance-release/issues/6234)
+
+## 2024.8.1 (5 August 2024) Release
+
+Notable changes:
+
+-   Release version that includes changes through the [2024.7.104](https://github.com/microsoft/pylance-release/blob/main/CHANGELOG.md#20247104-31-july-2024-prerelease) prerelease build.
+
+## 2024.7.104 (31 July 2024) PreRelease
+
+Notable changes:
+
+-   Bug fix: Pylance reports false errors then crashes [pylance-release#6178](https://github.com/microsoft/pylance-release/issues/6178)
+
+## 2024.7.103 (29 July 2024) PreRelease
+
+Notable changes:
+
+-   Bug fix: Highlighting fails after switching between monorepo projects (when switching python interpreters) [pylance-release#5995](https://github.com/microsoft/pylance-release/issues/5995)
+
+Pylance's copy of Pyright has been updated from 1.1.372 to 1.1.373.
+
+-   See Pyright's release notes for details: [1.1.373](https://github.com/microsoft/pyright/releases/tag/1.1.373)
+
 ## 2024.7.102 (24 July 2024) PreRelease
 
 Notable changes:
@@ -339,6 +1399,12 @@ Pylance's copy of Pyright has been updated from 1.1.348 to 1.1.350.
 
 -   See Pyright's release notes for details: [1.1.349](https://github.com/microsoft/pyright/releases/tag/1.1.349), [1.1.350](https://github.com/microsoft/pyright/releases/tag/1.1.350)
 
+## 2024.2.4 (21 January 2025) Release
+
+Notable changes:
+
+-   Bug fix: Support PTVS 17.10 requirements
+
 ## 2024.2.3 (4 March 2024) Release
 
 Notable changes:
@@ -550,7 +1616,7 @@ Notable changes:
 
 ## 2023.10.40 (20 October 2023) Release
 
-This is a hotfix release based on [2023.10.30](https://github.com/microsoft/pyrx/blob/main/packages/vscode-pylance/CHANGELOG.md#20231030-18-october-2023-release) with the following changes:
+This is a hotfix release based on [2023.10.30](https://github.com/microsoft/pylance-release/blob/main/CHANGELOG.md#20231030-18-october-2023-release) with the following changes:
 
 -   Bug fix: Pylance latest release killing remote connections to notebooks [pylance-release#4983](https://github.com/microsoft/pylance-release/issues/4983)
 
